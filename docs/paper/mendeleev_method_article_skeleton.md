@@ -2,7 +2,12 @@
 
 ## Status
 
-Working skeleton for the English research paper. This document keeps the terminology already established in the thesis and presentation:
+Working master plan for the English research paper. This document now serves as both:
+
+- the structural plan for the paper
+- the session-context handoff note for future work
+
+The terminology remains aligned with the thesis and presentation:
 
 - `Sequence Pattern Hypothesis`
 - `Context-Pattern Duality`
@@ -12,13 +17,32 @@ Working skeleton for the English research paper. This document keeps the termino
 
 The paper should present the hypothesis as a cross-domain research claim supported by two case studies, not as a universal law already proven.
 
-Current drafting status:
+Current manuscript status:
 
-- drafted: `abstract_v1.md`
-- drafted: `introduction_v1.md`
-- drafted: `sequence_pattern_hypothesis_v1.md`
-- drafted: `context_pattern_duality_v1.md`
-- next: language case study
+- full manuscript draft assembled in `article_v1.md`
+- LaTeX manuscript assembled in `article_v1.tex`
+- compiled PDF available in `article_v1.pdf`
+- section drafts for all major parts already exist in this folder
+- artifact appendix already inserted into the LaTeX draft
+
+Current project stage:
+
+- `full v1 draft complete`
+- `revision and submission-hardening phase`
+
+Immediate next work:
+
+- tighten claims and wording for scientific caution
+- add or decide on figures and tables
+- formalize references/citation style beyond the current artifact appendix
+- run a full consistency pass across language case, weather case, and cross-domain synthesis
+- prepare a cleaner submission-oriented `v2`
+
+Session handoff note:
+
+- do not restart from section drafting
+- start from `article_v1.tex` as the current source of truth
+- use this file to track revision status, remaining work, and next concrete actions
 
 ## One-Sentence Paper Claim
 
@@ -744,12 +768,17 @@ If a separate weather repository or report is available later, add its exact cit
 
 ## Suggested Next Files
 
+Context for future sessions:
+
+- current source of truth: [article_v1.tex](/home/vlad/Dev/FYP_LLM/docs/paper/article_v1.tex)
+- compiled draft: [article_v1.pdf](/home/vlad/Dev/FYP_LLM/docs/paper/article_v1.pdf)
+- artifact link inventory: [references_artifacts.md](/home/vlad/Dev/FYP_LLM/docs/paper/references_artifacts.md)
+- weather evidence support note: [weather_case_evidence.md](/home/vlad/Dev/FYP_LLM/docs/paper/weather_case_evidence.md)
+
 Possible follow-up files for this folder:
 
 - `related_work_notes.md`
 - `ela_case_evidence.md`
-- `language_case_v1.md`
-- `weather_case_v1.md`
 - `references_seed.md`
 
 Weather-side case note created:
@@ -762,3 +791,16 @@ Drafted section files already created:
 - [introduction_v1.md](/home/vlad/Dev/FYP_LLM/docs/paper/introduction_v1.md)
 - [sequence_pattern_hypothesis_v1.md](/home/vlad/Dev/FYP_LLM/docs/paper/sequence_pattern_hypothesis_v1.md)
 - [context_pattern_duality_v1.md](/home/vlad/Dev/FYP_LLM/docs/paper/context_pattern_duality_v1.md)
+- [background_positioning_v1.md](/home/vlad/Dev/FYP_LLM/docs/paper/background_positioning_v1.md)
+- [language_case_v1.md](/home/vlad/Dev/FYP_LLM/docs/paper/language_case_v1.md)
+- [weather_case_v1.md](/home/vlad/Dev/FYP_LLM/docs/paper/weather_case_v1.md)
+- [cross_domain_synthesis_v1.md](/home/vlad/Dev/FYP_LLM/docs/paper/cross_domain_synthesis_v1.md)
+- [discussion_v1.md](/home/vlad/Dev/FYP_LLM/docs/paper/discussion_v1.md)
+- [limitations_v1.md](/home/vlad/Dev/FYP_LLM/docs/paper/limitations_v1.md)
+- [conclusion_v1.md](/home/vlad/Dev/FYP_LLM/docs/paper/conclusion_v1.md)
+
+Recommended next-session entry point:
+
+- read this file first
+- then open `article_v1.tex`
+- continue from the `Current project stage` and `Immediate next work` blocks above

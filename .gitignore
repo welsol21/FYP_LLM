@@ -1,7 +1,7 @@
 # -------------------------
 # Docs (local only)
 # -------------------------
-docs/Pattern Cardinality vs Variant Infinity.docx
+docs/archive/Pattern Cardinality vs Variant Infinity.docx
 docs/claudy_*.txt
 
 # -------------------------
@@ -129,3 +129,14 @@ frontend/public/models/
 frontend/public/ffmpeg/
 frontend/public/onnx/
 docs/StudentInc2026/
+
+# LaTeX build artifacts
+*.aux
+*.fdb_latexmk
+*.fls
+*.out
+*.synctex.gz
+*.toc
+
+# Local agent markers
+.codex

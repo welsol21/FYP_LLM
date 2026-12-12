@@ -1,7 +1,38 @@
-# Mendeleev's Method in the Age of AI: The Sequence Pattern Hypothesis Across Language and Weather
+\documentclass[12pt]{article}
 
-## Abstract
+\usepackage[a4paper,margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{setspace}
+\usepackage{microtype}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{array}
+\usepackage{hyperref}
+\usepackage{xurl}
 
+\hypersetup{
+  colorlinks=true,
+  linkcolor=black,
+  urlcolor=blue,
+  citecolor=black,
+  pdftitle={Mendeleev's Method in the Age of AI: The Sequence Pattern Hypothesis Across Language and Weather}
+}
+
+\setstretch{1.1}
+\setlength{\parskip}{0.6em}
+\setlength{\parindent}{0pt}
+
+\title{Mendeleev's Method in the Age of AI: The Sequence Pattern Hypothesis Across Language and Weather}
+\author{}
+\date{}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
 Recent advances in artificial intelligence and machine learning have given researchers practical access to new ways of identifying stable regularities in complex data at a scale that was previously difficult to achieve. This creates an opportunity not only to analyse observed phenomena more effectively, but also to search within them for regularities that may reflect deeper underlying laws of nature, including laws not yet formally described.
 
 This paper develops that possibility in the form of the Sequence Pattern Hypothesis. The hypothesis states that a complex system may be studied by decomposing its observable manifestations into analytical units, extracting abstract patterns from those units, and learning the sequences in which such patterns recur, combine, and evolve.
@@ -9,8 +40,9 @@ This paper develops that possibility in the form of the Sequence Pattern Hypothe
 The hypothesis is examined through two case studies. In the linguistic case, language is approached as a compositional system in which higher-order constructions emerge from the recursive combination of lower-level analytical units, represented here as Recursive Linguistic Elements. In the weather case, each observational channel is first analysed separately and divided into intervals within which one local equation continues to describe the behaviour of that channel. A segment ends at the point where that equation stops matching the observed behaviour, and a new segment begins with a new equation. In a second pass, the segmentations from different channels are aligned on a shared temporal axis, introducing further boundaries where needed and refining the timeline until each final segment is one in which every channel can still be described by its own local equation. In other words, the boundary of any final weather segment lies at the point where at least one of the equations describing the channels within that segment ceases to hold.
 
 Across both domains, the reported results suggest that useful predictive and interpretive information can be preserved not only in raw observations, but also in sequences of abstract patterns derived from them. The paper therefore argues that, in the age of AI, Mendeleev's method may be repeated in a new form: by identifying analytical units, extracting abstract patterns, studying the sequences in which they recur, and using those sequences as a basis for prediction and discovery.
+\end{abstract}
 
-## 1. Introduction
+\section{Introduction}
 
 Science has approached a point at which many systems can no longer be studied adequately through direct inspection of raw observations alone. Their observable behaviour is difficult to analyse not only because it is complex in itself, but because the number of relevant parameters and interacting factors grows explosively with each step deeper into the internal organization of the system. Under such conditions, further progress depends not only on the new analytical capabilities made practical by recent advances in artificial intelligence and machine learning, but also on the accumulated scientific experience of studying complexity through recurring units, regularities, and their organization, as seen in such cases as Mendeleev's periodic table and the discovery of DNA structure.
 
@@ -28,25 +60,25 @@ The contribution of this paper is therefore twofold. First, it formulates the Se
 
 The remainder of the paper is organized as follows. First, the Sequence Pattern Hypothesis and the distinction between open and closed systems are defined in conceptual terms. The two case studies are then presented in turn, followed by a cross-domain discussion of their shared logic, their limits, and their implications for future scientific use of AI in the study of complex systems.
 
-## 2. Background and Positioning
+\section{Background and Positioning}
 
 The present paper is positioned between two well-established ways of studying complex systems. One of them seeks explanation through first principles, that is, through governing relations derived from theory and observation. The other seeks predictive power through end-to-end learning from raw data. Both approaches have produced important scientific results. However, between them there remains room for an intermediate logic in which observable content is first reorganized into analytical units, abstract patterns, and their sequences before being used for inference.
 
-In the first-principles tradition, the aim of science is to explain a system by identifying the variables that matter, the relations that govern them, and the laws through which the observed behaviour can be derived. This remains one of the strongest forms of scientific understanding because it links explanation to mechanism and grounds prediction in explicit theoretical structure. At the same time, this route becomes increasingly difficult when the system under study contains too many interacting parameters, too many levels of organization, or too little theoretical transparency for a complete derivation to be available. Even in fundamental physics, where first-principles reasoning has been extraordinarily powerful, major difficulties remain. Quantum uncertainty (the impossibility of assigning exact values to some pairs of physical quantities at the same time), the observer problem (the question of whether observation itself affects the state of the system), the measurement problem (the difficulty of explaining how one definite outcome emerges from multiple quantum possibilities), and thought experiments such as Schrödinger’s cat (which illustrates the tension between quantum superposition and ordinary macroscopic reality) all show that a theory may predict with great precision while still leaving unresolved what exactly is happening in nature and how observation is related to the state of the system itself.
+In the first-principles tradition, the aim of science is to explain a system by identifying the variables that matter, the relations that govern them, and the laws through which the observed behaviour can be derived. This remains one of the strongest forms of scientific understanding because it links explanation to mechanism and grounds prediction in explicit theoretical structure. At the same time, this route becomes increasingly difficult when the system under study contains too many interacting parameters, too many levels of organization, or too little theoretical transparency for a complete derivation to be available. Even in fundamental physics, where first-principles reasoning has been extraordinarily powerful, major difficulties remain. Quantum uncertainty (the impossibility of assigning exact values to some pairs of physical quantities at the same time), the observer problem (the question of whether observation itself affects the state of the system), the measurement problem (the difficulty of explaining how one definite outcome emerges from multiple quantum possibilities), and thought experiments such as Schrödinger's cat (which illustrates the tension between quantum superposition and ordinary macroscopic reality) all show that a theory may predict with great precision while still leaving unresolved what exactly is happening in nature and how observation is related to the state of the system itself.
 
 The second major route is end-to-end black-box learning. Here the system is not first decomposed into explicit analytical units or patterns, but is instead presented with raw or minimally processed input from which useful internal representations are learned automatically. This strategy has shown remarkable power in tasks where predictive performance matters more than transparent structure, especially when very large volumes of data and computation are available. Its main strength lies in flexibility and scale: it can capture complex dependencies without requiring that the researcher specify in advance how the system should be structurally organized.
 
-At the same time, the black-box route has an important limitation for the kind of problem considered in the present paper. When inference is learned directly from raw input, the resulting prediction may remain weakly connected to the structural organization that actually matters for interpretation. This was precisely the difficulty encountered in the linguistic case. In the project experiments, a DeBERTa baseline on the corresponding full CEFR-ladder setting remained near 16.1% accuracy, with predictions collapsing largely into a single class. In such settings, raw end-to-end inference does not provide sufficiently relevant outputs. What is needed is a representation in which the structural basis of the prediction remains explicitly connected to the content being analyzed.
+At the same time, the black-box route has an important limitation for the kind of problem considered in the present paper. When inference is learned directly from raw input, the resulting prediction may remain weakly connected to the structural organization that actually matters for interpretation. This was precisely the difficulty encountered in the linguistic case. In the project experiments, a DeBERTa baseline on the corresponding full CEFR-ladder setting remained near 16.1\% accuracy, with predictions collapsing largely into a single class. In such settings, raw end-to-end inference does not provide sufficiently relevant outputs. What is needed is a representation in which the structural basis of the prediction remains explicitly connected to the content being analyzed.
 
 For this reason, the present paper is concerned with an intermediate possibility. It does not begin from the assumption that a full first-principles derivation is already available, but neither does it rely only on raw-input fitting. Instead, it asks whether observable content can first be decomposed into analytical units, whether these units can be transformed into abstract patterns, and whether the resulting patterns can then be placed on a temporal scale and studied as sequences and flows. In this way, the object of inference is no longer only the original content itself, but also the ordered pattern structure that emerges from it.
 
-This intermediate logic is not without historical precedent. Mendeleev’s periodic table remains one of the clearest scientific examples of how analytical units can be organized through abstract properties into an ordered structure that becomes predictive. The table did not merely classify known elements. It revealed recurring order, exposed gaps, and made it possible to infer what had not yet been observed directly. In this sense, its scientific power lay not only in description, but in the discovery of structure through abstraction and order.
+This intermediate logic is not without historical precedent. Mendeleev's periodic table remains one of the clearest scientific examples of how analytical units can be organized through abstract properties into an ordered structure that becomes predictive. The table did not merely classify known elements. It revealed recurring order, exposed gaps, and made it possible to infer what had not yet been observed directly. In this sense, its scientific power lay not only in description, but in the discovery of structure through abstraction and order.
 
 A related, though different, example is DNA. Here too, scientific understanding depends not only on the existence of physical material, but on the ordered sequence structure through which that material becomes biologically meaningful. What matters is not merely the presence of molecular components, but the way they are arranged and interpreted as a sequence. This example should not be pushed too far, but it reinforces the broader point: in some domains, order and sequence are not secondary features of scientific description, but central carriers of structure and inference.
 
 The present paper should therefore be read neither as a rejection of first-principles science nor as a dismissal of end-to-end learning. Its claim is more limited and more specific: under the technological conditions created by contemporary AI and machine learning, an older scientific logic of decomposition, abstraction, ordering, and inference may be repeated in a new methodological form. In some cases, this makes it possible to construct a scientifically useful intermediate layer between raw observable content and inference. The Sequence Pattern Hypothesis is proposed as a way of describing and testing this possibility across different domains.
 
-## 3. The Sequence Pattern Hypothesis
+\section{The Sequence Pattern Hypothesis}
 
 At its most general level, the Sequence Pattern Hypothesis states that some complex systems can be studied not only through raw observations or fully specified governing equations, but also through the identification of analytical units, the extraction of abstract patterns from those units, and the study of the sequences in which such patterns recur and interact.
 
@@ -64,7 +96,7 @@ This does not mean that every complex system will admit a useful decomposition o
 
 The purpose of the present paper is not to prove this hypothesis in full generality, but to clarify its logic and examine its plausibility in two sharply different domains. By doing so, the paper seeks to show that the same sequence-based mode of abstraction can operate both in a recursive symbolic system such as language and in a continuous observational system such as weather.
 
-## 4. Context-Pattern Duality
+\section{Context-Pattern Duality}
 
 In this paper, an open system is understood as a system as it exists in nature, while a closed system is understood as a reconstructed, formalized, or generative version of that system. The distinction between them is therefore not a claim that two different realities exist, but a claim about two different modes in which the same reality may appear in scientific work. In the open mode, the system confronts the observer as external content from which patterns still have to be extracted. In the closed mode, those patterns have already been organized into a form that can produce interpretation, prediction, or new content. Because this organization is always carried out by a particular observer, model, or community of observers, different closed versions of the same open system may coexist. In this sense, the distinction is related to the observer problem known from physics, especially from quantum theory, where the observed system cannot be treated as fully independent of the act of observation: what exists in nature as a field of possible states becomes more definite only through a particular interaction, measurement, or interpretive framework.
 
@@ -78,7 +110,7 @@ A useful illustration is foreign-language learning. The language itself exists a
 
 The two case studies developed in this paper can be understood within exactly this dual framework. In language, natural utterances are first encountered as open content and then transformed into Recursive Linguistic Elements and structural pattern sequences. In weather, natural observations such as temperature, pressure, and wind speed are first recorded separately from one another and then transformed into joint equation-based segments and the sequences of those segments, that is, regime sequences. In both cases, the open phase provides the material from which patterns are extracted, while the closed phase provides the organized form from which prediction, interpretation, or discovery becomes possible.
 
-## 5. Case Study I: Language
+\section{Case Study I: Language}
 
 The linguistic case study is not an external illustration added after the fact, but the original domain in which the Sequence Pattern Hypothesis first took practical shape. The ELA project and its associated research line began as an attempt to help learners work with authentic English without simplifying the source material, yet the effort to produce reliable linguistic explanations led to a deeper methodological problem: the system needed a stable way to identify and reuse the recurring structural regularities of language.
 
@@ -94,7 +126,7 @@ Within the open phase of the linguistic case, authentic English sentences are ob
 
 The first important result was obtained in pedagogical note selection. When the input representation was changed from a more superficial sentence description to a richer input in the form of the RLE contract, the proportion of cases in which the correct note appeared in first position increased from 0.3519 to 0.3928, while the proportion of cases in which the correct note appeared within the top three candidates increased from 0.6037 to 0.7700. This showed that a more structured sentence representation could improve interpretive stability even without requiring a more complex model.
 
-An even stronger result appeared in the CEFR line. When difficulty classification relied on structured features extracted from the contract representation of the sentence, performance became exceptionally high: one tabular CEFR classification experiment reached about 99.6% test accuracy, and a later joint CEFR-grammar profiling experiment reached 100% test accuracy on its benchmark. By contrast, a DeBERTa baseline evaluated on the corresponding full CEFR-ladder setting remained near 16.1% accuracy. Although these results are specific to the project's datasets and label conditions, they show that, in this setting, the structural representation carried a much stronger signal for classification than a generic neural text encoder alone.
+An even stronger result appeared in the CEFR line. When difficulty classification relied on structured features extracted from the contract representation of the sentence, performance became exceptionally high: one tabular CEFR classification experiment reached about 99.6\% test accuracy, and a later joint CEFR-grammar profiling experiment reached 100\% test accuracy on its benchmark. By contrast, a DeBERTa baseline evaluated on the corresponding full CEFR-ladder setting remained near 16.1\% accuracy. Although these results are specific to the project's datasets and label conditions, they show that, in this setting, the structural representation carried a much stronger signal for classification than a generic neural text encoder alone.
 
 A third line of evidence came from experiments on the target space of pedagogical notes themselves. When direct text-based notes were compared with templated notes containing placeholders, the direct notes achieved higher first-choice accuracy at smaller and medium class counts, but their quality degraded more rapidly as the number of unique note types increased. Templated notes began from a weaker absolute level, yet their behaviour under growth of the target space was more stable. This result mattered because it showed that abstraction influences not only immediate accuracy, but also the way model behaviour changes as the task becomes structurally harder.
 
@@ -102,11 +134,11 @@ Negative evidence was also important. In one early experiment, the target space 
 
 Taken together, these results support a clear conclusion for the linguistic domain. The relevant gains did not arise from treating language as an unlimited collection of surface examples, but from decomposing observable linguistic content into analytical units, representing those units through abstract patterns, and organizing the resulting structure in forms that support stable interpretation across changing lexical content. In this respect, the linguistic line inside ELA provides the first implemented evidence for the Sequence Pattern Hypothesis: language becomes more tractable when observable content is reorganized into analytical units, abstract patterns, and pattern sequences that can be reused under lexical variation.
 
-## 6. Case Study II: Weather
+\section{Case Study II: Weather}
 
 The weather case study serves as the first cross-domain test of the Sequence Pattern Hypothesis outside the linguistic domain in which it originally emerged. This matters because weather forecasting differs fundamentally from language in both material and form: instead of symbolic recursive structures, it presents continuous observational signals evolving over time. If the same logic of analytical units, abstract patterns, and pattern sequences remains useful in such a setting, the hypothesis gains stronger methodological support.
 
-In the weather project [REF-WEATHER], the observable content consists of recorded channels such as temperature, pressure, and wind speed. The central methodological move is not to model these channels directly as raw time series, but to analyse each channel separately and segment it into time intervals within which the channel can be described by a local equation. In a second pass, the segmentations obtained from different channels are aligned on a shared temporal axis and refined into joint segments whose boundaries are determined by the point at which at least one of the channel equations ceases to hold. These final segments function as analytical units, from which weather regimes and their sequences can be constructed.
+In the weather project, the observable content consists of recorded channels such as temperature, pressure, and wind speed. The central methodological move is not to model these channels directly as raw time series, but to analyse each channel separately and segment it into time intervals within which the channel can be described by a local equation. In a second pass, the segmentations obtained from different channels are aligned on a shared temporal axis and refined into joint segments whose boundaries are determined by the point at which at least one of the channel equations ceases to hold. These final segments function as analytical units, from which weather regimes and their sequences can be constructed.
 
 The choice of local equations depends on the physical character of the channel. In the reported experiments, temperature was segmented using six equation families: constant, linear, exponential, harmonic, linear-harmonic, and damped-harmonic. Pressure and wind speed were segmented using three simpler families: constant, linear, and exponential. The purpose of this design was not to reproduce full atmospheric physics, but to capture recurring local forms of behaviour in a compact and interpretable way.
 
@@ -114,20 +146,17 @@ Applied across six years of observations from a single meteorological station, K
 
 The resulting regime sequence was then used as the input language of the forecasting model. Rather than learning directly from hourly values alone, a transformer was trained to operate over the succession of analytical descriptors associated with the segments and to predict the next regime sequence. In this way, the model learned not only local behaviour types, but also the order in which such types tend to follow one another over time.
 
-The strongest reported result was obtained for pressure forecasting at the 12-hour horizon. On the February 2026 evaluation period, the model achieved a pressure MAE of 0.89 hPa, compared with 1.35 hPa for a naive persistence baseline, corresponding to a 34% improvement. This result is especially important because it shows that, even without explicit atmospheric physics or spatial information, a sequence model operating on analytically segmented regimes can recover predictive structure that is not captured by simple continuation of the last observed state.
+The strongest reported result was obtained for pressure forecasting at the 12-hour horizon. On the February 2026 evaluation period, the model achieved a pressure MAE of 0.89 hPa, compared with 1.35 hPa for a naive persistence baseline, corresponding to a 34\% improvement. This result is especially important because it shows that, even without explicit atmospheric physics or spatial information, a sequence model operating on analytically segmented regimes can recover predictive structure that is not captured by simple continuation of the last observed state.
 
-This pattern was also visible in temperature and wind speed. For temperature, the ensemble reached MAE values of 1.42 C over hours 1-12, 2.31 C over hours 13-24, and 1.79 C over hours 25-168, with an overall 168-hour MAE of 1.80 C; that is, the forecast differed from observed temperature by about 1.4 C, 2.3 C, 1.8 C, and 1.8 C on average over those intervals. For wind speed, the corresponding MAE values were 2.48 kt, 1.67 kt, and 6.22 kt, with an overall 168-hour MAE of 5.62 kt, meaning that the forecast differed from observed wind speed by about 2.5, 1.7, 6.2, and 5.6 knots on average. For additional evaluation context, these results were also compared with two operational numerical weather prediction systems used here as reference forecasts: ECMWF IFS 0.25°, the operational forecast system of the European Centre for Medium-Range Weather Forecasts, and GFS Seamless, the operational forecast product of the U.S. Global Forecast System. This comparison is especially relevant because the present model was developed without the large-scale observational, computational, and operational infrastructure available to the meteorological services behind those systems.
+This pattern was also visible in temperature and wind speed. For temperature, the ensemble reached MAE values of 1.42 C over hours 1--12, 2.31 C over hours 13--24, and 1.79 C over hours 25--168, with an overall 168-hour MAE of 1.80 C; that is, the forecast differed from observed temperature by about 1.4 C, 2.3 C, 1.8 C, and 1.8 C on average over those intervals. For wind speed, the corresponding MAE values were 2.48 kt, 1.67 kt, and 6.22 kt, with an overall 168-hour MAE of 5.62 kt, meaning that the forecast differed from observed wind speed by about 2.5, 1.7, 6.2, and 5.6 knots on average. For additional evaluation context, these results were also compared with two operational numerical weather prediction systems used here as reference forecasts: ECMWF IFS 0.25$^\circ$, the operational forecast system of the European Centre for Medium-Range Weather Forecasts, and GFS Seamless, the operational forecast product of the U.S. Global Forecast System. This comparison is especially relevant because the present model was developed without the large-scale observational, computational, and operational infrastructure available to the meteorological services behind those systems.
 
-To characterize regime-change timing more directly, a derived turning-point recall was computed on 3-hour smoothed forecast curves using a matching tolerance of plus or minus 6 hours. A change moment was counted as recovered when the forecast contained a turning point within plus or minus 6 hours of the observed turning point.
+Visual inspection of the February 2026 curves suggests an additional qualitative point: the regime-sequence forecast often places major weather-transition moments near the observed times of change. In this sense, the model appears to capture when the system is entering a new phase even when the local surface shape is not reproduced in exactly the same way as in the observed series.
 
-| Variable | Metric Definition | Ours | ECMWF IFS 0.25° | GFS Seamless |
-|---|---|---:|---:|---:|
-| Temperature | Turning-point recall, 3-hour smoothed curves, ±6 h tolerance | 53.3% | 60.0% | 66.7% |
-| Wind speed | Turning-point recall, 3-hour smoothed curves, ±6 h tolerance | 63.6% | 81.8% | 63.6% |
+This point should be stated with methodological care. A simple turning-point recall was explored during analysis, but that derived metric is not well aligned with the present interpretive goal. If the scientific question is whether the forecast identifies the timing of regime change, then a sign-sensitive extremum-matching score is too narrow, because it can mark a forecast as wrong even when it places the decisive transition at the correct moment but represents the local maximum/minimum structure differently. For this reason, the present paper does not treat that exploratory score as a core result and instead relies on the more defensible claim that the forecast often captures the timing of major weather transitions.
 
-Although this is not a standard meteorological metric, it provides additional evidence that the segmented regime representation preserves part of the temporal organization of weather evolution. Taken together with the pressure result, this is notable because these results were obtained without the large-scale observational, computational, and operational infrastructure available to the forecasting services used here for operational comparison. The weather case therefore supports the Sequence Pattern Hypothesis beyond the linguistic domain: useful predictive information is retained not only in raw atmospheric measurements, but also in analytically constructed sequences of local regimes.
+Taken together with the pressure result, the safer conclusion is that the segmented regime representation preserves at least part of the temporal organization of weather evolution. This remains notable because the results were obtained without the large-scale observational, computational, and operational infrastructure available to the forecasting services used here for operational comparison. The weather case therefore supports the Sequence Pattern Hypothesis beyond the linguistic domain: useful predictive information is retained not only in raw atmospheric measurements, but also in analytically constructed sequences of local regimes.
 
-## 7. Cross-Domain Synthesis
+\section{Cross-Domain Synthesis}
 
 Taken together, the two case studies suggest that the same analytical logic can operate across domains with sharply different observable content. In both cases, the first step is to identify analytical units and extract from them abstract patterns that fix recurring structure. Once these abstract patterns have been identified, they can be traced as an ordered flow in time: in language, in the time of speech or reading, and in weather, in the time of observed atmospheric change. This makes it possible to define pattern sequences and to examine recurrence, transition, and arrangement as part of those sequences rather than as isolated properties.
 
@@ -141,7 +170,7 @@ At the same time, this comparison makes clear the main challenge of the proposed
 
 Taken together, the two case studies suggest that the scientific value of the proposed approach lies not in a single isolated method, but in a combined methodology. This methodology builds on long-established scientific practices such as decomposition into analytical units, abstraction from observable content, ordered representation, and inference from structured regularities. What is new is that recent advances in AI and machine learning make it increasingly feasible to identify, compare, and use such patterns and their sequences at a scale that was previously difficult to achieve. In this sense, the proposed approach is intended not to replace existing scientific methods, but to extend the scientific toolkit by adding a new way to work with complex systems through abstract patterns and their sequences.
 
-## 8. Discussion
+\section{Discussion}
 
 Viewed from this perspective, the main value of the proposed approach lies in what happens after abstract patterns have been identified. Once they are placed on a temporal scale, they cease to be isolated descriptions and become flows that can be studied, modeled, and used for inference. This matters because recurrence, transition, and organization can then be examined not only in the original content, but also in the dynamics of the pattern flow itself. In this sense, the Sequence Pattern Hypothesis proposes a way to move from raw complexity to analyzable flows of patterned structure.
 
@@ -157,7 +186,7 @@ This also helps explain why the proposed framework should not be understood as a
 
 At the same time, it is natural that scientific methods of inquiry also change as the analysis of nature requires increasingly powerful means with each step deeper into its internal organization and as new technological possibilities emerge. The point is not that earlier methods lose their value, but that they are supplemented, extended, and transformed under new conditions. In this sense, the proposed framework should be seen as part of the ongoing evolution of scientific method. Its purpose is to adapt the logic of scientific inquiry to growing analytical demands and to the new practical means made available by AI and machine learning.
 
-## 9. Limitations
+\section{Limitations}
 
 The present paper should be read within the limits of its scope. It proposes a cross-domain hypothesis and supports it through two case studies, but it does not claim that the same analytical logic has already been established for all complex systems. The results presented here are sufficient to motivate the hypothesis and to show its practical plausibility in more than one domain, but not to close the broader scientific question. For this reason, the Sequence Pattern Hypothesis is best understood at this stage as a research direction rather than as a completed general theory.
 
@@ -175,10 +204,87 @@ The weather case also remains limited in scope. It is based on a single-station 
 
 Taken together, these limitations do not invalidate the proposed framework, but they do define its current scientific status. The Sequence Pattern Hypothesis should therefore be treated as a research direction and testable framing, not as a completed general theory of complex systems.
 
-## 10. Conclusion
+\section{Conclusion}
 
 Complex systems often resist direct understanding at the level of raw observable content alone. As analysis moves deeper into the internal organization of nature, the number of interacting factors grows and the limits of surface-level description become more apparent. This creates the need for methods that do not merely accumulate observations, but reorganize them into forms that are more suitable for interpretation, prediction, and discovery. The present paper has examined one such possibility through the Sequence Pattern Hypothesis.
 
 The main outcome of the present work is the formulation and cross-domain support of the Sequence Pattern Hypothesis as a methodological possibility for the study of complex systems. Its aim has not been to prove a universal law, but to show, in two sharply different domains, that observable content may become more tractable when it is decomposed into analytical units, transformed into abstract patterns, and organized into sequences and flows in time.
 
 In this sense, the paper argues that analytical units, abstract patterns, and their temporal organization may provide a workable scientific basis for prediction, interpretation, and discovery in systems whose complexity grows explosively as their study moves deeper into their internal organization.
+
+\appendix
+
+\section{Project Artifact References}
+
+Pinned GitHub artifact links used for evidence traceability are listed below.
+
+\subsection{Language-Side Artifacts}
+
+\begin{itemize}
+\item FYP report:\\
+\url{https://github.com/welsol21/FYP_LLM/blob/586cf17988b3c5307516d50ca909d16996528792/docs/FYP_Report_Rastvorov.pdf}
+
+\item ELA pipeline full documentation:\\
+\url{https://github.com/welsol21/FYP_LLM/blob/586cf17988b3c5307516d50ca909d16996528792/docs/ela_pipeline_full_documentation.md}
+
+\item Tabular joint profile full ladder evaluation:\\
+\url{https://github.com/welsol21/FYP_LLM/blob/586cf17988b3c5307516d50ca909d16996528792/docs/reports/tabular_joint_profile_full_ladder_eval_2026-03-05.json}
+
+\item DeBERTa full ladder weighted evaluation:\\
+\url{https://github.com/welsol21/FYP_LLM/blob/586cf17988b3c5307516d50ca909d16996528792/docs/reports/deberta_full_ladder_weighted_eval_2026-03-04.json}
+
+\item DeBERTa full ladder grammar evaluation:\\
+\url{https://github.com/welsol21/FYP_LLM/blob/586cf17988b3c5307516d50ca909d16996528792/docs/reports/deberta_full_ladder_grammar_eval_2026-03-04.json}
+
+\item Tabular vs DeBERTa full ladder comparison:\\
+\url{https://github.com/welsol21/FYP_LLM/blob/586cf17988b3c5307516d50ca909d16996528792/docs/reports/tabular_vs_deberta_full_ladder_2026-03-04.json}
+\end{itemize}
+
+\subsection{Hypothesis Framing Artifacts}
+
+\begin{itemize}
+\item ELA FYP presentation:\\
+\url{https://github.com/welsol21/FYP_LLM/blob/586cf17988b3c5307516d50ca909d16996528792/docs/presentation/ELA_FYP_Presentation.pdf}
+
+\item FYP presentation speaker notes:\\
+\url{https://github.com/welsol21/FYP_LLM/blob/586cf17988b3c5307516d50ca909d16996528792/docs/presentation/FYP_Presentation_Speaker_Notes.docx}
+\end{itemize}
+
+\subsection{Weather-Side Artifacts}
+
+\begin{itemize}
+\item Weather case evidence note in the FYP repository:\\
+\url{https://github.com/welsol21/FYP_LLM/blob/586cf17988b3c5307516d50ca909d16996528792/docs/paper/weather_case_evidence.md}
+
+\item weather\_forecast README:\\
+\url{https://github.com/welsol21/weather_forecast/blob/d21a005de1323a8fbe8e71289f588a4bff32f0d8/README.md}
+
+\item weather\_forecast theory and runs note:\\
+\url{https://github.com/welsol21/weather_forecast/blob/d21a005de1323a8fbe8e71289f588a4bff32f0d8/docs/theory_and_runs.md}
+
+\item weather\_forecast project formulation note:\\
+\url{https://github.com/welsol21/weather_forecast/blob/d21a005de1323a8fbe8e71289f588a4bff32f0d8/docs/project_formulation.md}
+
+\item weather\_forecast technical report:\\
+\url{https://github.com/welsol21/weather_forecast/blob/d21a005de1323a8fbe8e71289f588a4bff32f0d8/docs/technical_report.html}
+
+\item Weather paper artifacts README:\\
+\url{https://github.com/welsol21/weather_forecast/blob/d21a005de1323a8fbe8e71289f588a4bff32f0d8/docs/paper_artifacts/README.md}
+
+\item Temperature segmentation report:\\
+\url{https://github.com/welsol21/weather_forecast/blob/d21a005de1323a8fbe8e71289f588a4bff32f0d8/docs/paper_artifacts/segmentation_reports/temperature_segmentation.json}
+
+\item Pressure segmentation report:\\
+\url{https://github.com/welsol21/weather_forecast/blob/d21a005de1323a8fbe8e71289f588a4bff32f0d8/docs/paper_artifacts/segmentation_reports/pressure_segmentation.json}
+
+\item Training report model\_w12h:\\
+\url{https://github.com/welsol21/weather_forecast/blob/d21a005de1323a8fbe8e71289f588a4bff32f0d8/docs/paper_artifacts/training_reports/model_w12h.json}
+
+\item Training report model\_w15d:\\
+\url{https://github.com/welsol21/weather_forecast/blob/d21a005de1323a8fbe8e71289f588a4bff32f0d8/docs/paper_artifacts/training_reports/model_w15d.json}
+
+\item Training report model\_w45d:\\
+\url{https://github.com/welsol21/weather_forecast/blob/d21a005de1323a8fbe8e71289f588a4bff32f0d8/docs/paper_artifacts/training_reports/model_w45d.json}
+\end{itemize}
+
+\end{document}

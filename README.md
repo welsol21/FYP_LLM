@@ -107,7 +107,6 @@ FYP_LLM/
 ├── docs/                # Full documentation, thesis, specs
 ├── schemas/             # JSON schema definitions
 ├── tests/               # Unit and integration tests
-├── temp/                # Archived training scripts and datasets
 │
 ├── docker-compose.yml
 ├── Dockerfile
@@ -545,7 +544,8 @@ Each contract is a `Record<sentence_text, Node>` where nodes are recursive:
 | `docs/deploy_docker.md` | Docker deployment guide |
 | `docs/licenses_inventory.md` | Tool/model/data license inventory |
 | `docs/contract_field_ownership_2026-03-04.md` | Field responsibility matrix |
-| `docs/TODO.md` | Active work items |
+| `docs/archive/TODO.md` | Historical work items |
+| `docs/paper/article_v1.pdf` | Research paper draft (`Sequence Pattern Hypothesis`) |
 | `docs/sample.json` | Authoritative contract example |
 | `docs/FYP_ResearchProject_Thesis_VladyslavRastvorov_R00274535.pdf` | Year 3 Research Project thesis (research phase) |
 | `docs/FYP_Report_Rastvorov.pdf` | Year 4 FYP Implementation thesis (primary submission) |
