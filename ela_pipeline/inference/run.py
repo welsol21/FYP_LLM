@@ -13,14 +13,6 @@ from ela_pipeline.classifier.grammar_blueprints import build_note_blueprints
 from ela_pipeline.classifier.grammar_rules import map_pedagogical_grammar_classes
 from ela_pipeline.contract import deep_copy_contract
 from ela_pipeline.parse.spacy_parser import load_nlp
-from ela_pipeline.runtime import (
-    decide_media_route,
-    load_media_policy_limits_from_env,
-    RuntimeFeatureRequest,
-    build_runtime_capabilities,
-    resolve_runtime_mode,
-    validate_runtime_feature_request,
-)
 from ela_pipeline.skeleton.builder import build_skeleton
 from ela_pipeline.tam.rules import apply_tam
 from ela_pipeline.validation.validator import (
@@ -1328,6 +1320,15 @@ def main() -> None:
     parser.add_argument("--db-source-lang", default="en", help="Source language for sentence keying in DB.")
     parser.add_argument("--db-target-lang", default="none", help="Target language for sentence keying in DB.")
     args = parser.parse_args()
+
+    from ela_pipeline.runtime import (
+        decide_media_route,
+        load_media_policy_limits_from_env,
+        RuntimeFeatureRequest,
+        build_runtime_capabilities,
+        resolve_runtime_mode,
+        validate_runtime_feature_request,
+    )
 
     runtime_mode = resolve_runtime_mode(args.runtime_mode)
     runtime_caps = build_runtime_capabilities(runtime_mode, deployment_mode=args.deployment_mode)
