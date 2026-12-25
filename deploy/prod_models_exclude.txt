@@ -1,0 +1,9 @@
+# Research/duplicate models NOT needed on the production ELA server.
+# Use with rsync:
+#   rsync -avz --exclude-from=deploy/prod_models_exclude.txt artifacts/models/ <user>@<host>:<remote_path>/artifacts/models/
+tabular_note_classifier_v40_softprob_bow/
+tabular_note_classifier_contract_v1/
+tabular_joint_profile_random_forest_v1/
+t5_notes_contract_v16_hybrid_v2_book_enriched_v1/
+tabular_cefr_baseline_profile_*/
+tabular_grammar_baseline_full_ladder_logreg/
