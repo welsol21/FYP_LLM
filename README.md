@@ -80,9 +80,7 @@ FYP_LLM/
 │   ├── runtime/         # HTTP API server, media pipeline, service layer
 │   ├── validation/      # Schema validation, frozen-structure checks
 │   ├── db/              # SQLAlchemy ORM, SQL migrations
-│   ├── client_storage/  # Frontend project/file metadata (SQLite)
-│   ├── dataset/         # Dataset builders for training
-│   └── training/        # T5 fine-tuning pipeline
+│   └── client_storage/  # Frontend project/file metadata (SQLite)
 │
 ├── frontend/
 │   ├── src/
@@ -544,11 +542,9 @@ Each contract is a `Record<sentence_text, Node>` where nodes are recursive:
 | `docs/deploy_docker.md` | Docker deployment guide |
 | `docs/licenses_inventory.md` | Tool/model/data license inventory |
 | `docs/contract_field_ownership_2026-03-04.md` | Field responsibility matrix |
-| `docs/archive/TODO.md` | Historical work items |
-| `docs/paper/article_v1.pdf` | Research paper draft (`Sequence Pattern Hypothesis`) |
 | `docs/sample.json` | Authoritative contract example |
-| `docs/FYP_ResearchProject_Thesis_VladyslavRastvorov_R00274535.pdf` | Year 3 Research Project thesis (research phase) |
-| `docs/FYP_Report_Rastvorov.pdf` | Year 4 FYP Implementation thesis (primary submission) |
+
+> **Research & Sequence Pattern Hypothesis**: all research scripts, textbook/corpus extractors, training pipelines, evaluation reports, theses, posters, and the manuscript live on the [`research/sequence-patterns`](../../tree/research/sequence-patterns) branch.
 
 ---
 
